@@ -2,24 +2,24 @@
 
 Repository: skt-4; branch: part-0004.
 
-Sitemap main commit: `768280cc925134ace8c90da4a5771b234b5862b8`.
+Sitemap main commit: `0d85ff384f1a5e2eb4bfd4dfd36dda9f9eaf64ed`.
 
 These counts describe this run. Previously successful pages are retained.
 
 | Metric | Value |
 |---|---:|
-| Assigned URLs | 1932 |
-| Processed | 1932 |
-| Successful | 1932 |
+| Assigned URLs | 1931 |
+| Processed | 0 |
+| Successful | 0 |
 | Failed | 0 |
-| Already successful / skipped | 0 |
-| Pages no longer in sitemap | 0 |
-| Successful pages in current sitemap | 1932 |
-| Started (UTC) | 2026-12-10T20:35:09.2692682Z |
-| Finished (UTC) | 2026-12-10T21:25:13.7421776Z |
-| Duration | 00:50:04.4729094 |
-| Download bytes | 20163787 |
-| Upload bytes | 1306987 |
+| Already successful / skipped | 1931 |
+| Pages no longer in sitemap | 1 |
+| Successful pages in current sitemap | 1931 |
+| Started (UTC) | 2026-12-12T06:51:18.6575611Z |
+| Finished (UTC) | 2026-12-12T06:51:19.1900788Z |
+| Duration | 00:00:00.5325177 |
+| Download bytes | 0 |
+| Upload bytes | 0 |
 
 Traffic counters cover the HTTP transport used for requests, including redirects and challenge requests; they exclude Git transfers.
 
